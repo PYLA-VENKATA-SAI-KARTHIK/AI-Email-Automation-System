@@ -1,0 +1,41 @@
+Subject: Refund Request - Duplicate Charge on Invoice #INV-2024-8821
+
+Hello Billing Department,
+
+I noticed a duplicate charge on my credit card statement for Invoice #INV-2024-8821.
+
+Details:
+- Invoice Number: INV-2024-8821
+- Original Charge: $499.00 on January 5, 2024
+- Duplicate Charge: $499.00 on January 6, 2024
+- Total Overcharged: $499.00
+- Credit Card: Visa ending in 4532
+
+I've been a customer for 3 years and this is the first billing issue I've encountered. I've attached screenshots of both charges from my bank statement.
+
+Could you please:
+1. Confirm the duplicate charge
+2. Process a refund to my original payment method
+3. Provide a corrected invoice
+4. Confirm this won't affect my subscription status
+
+My account details:
+- Account ID: ACC-78945
+- Email: robert.williams@company.com
+- Subscription: Professional Plan (Annual)
+
+I need this resolved by January 15, 2024, as I'm closing my books for the quarter.
+
+Please let me know the expected timeline for the refund. I understand it may take 5-7 business days to appear on my statement.
+
+Thank you for your prompt attention to this matter.
+
+Best regards,
+Robert Williams
+Finance Manager
+robert.williams@company.com
++1-555-0145
+
+Attachments:
+- bank_statement_jan2024.pdf
+- invoice_INV-2024-8821.pdf

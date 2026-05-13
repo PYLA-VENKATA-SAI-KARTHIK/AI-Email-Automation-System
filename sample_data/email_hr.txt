@@ -1,0 +1,40 @@
+Subject: Application for Senior Software Engineer Position
+
+Dear Hiring Manager,
+
+I am writing to express my interest in the Senior Software Engineer position posted on your careers page (Job ID: SE-2024-045).
+
+About me:
+- 6 years of experience in full-stack development
+- Expertise in Python, React, Node.js, and AWS
+- Led teams of 5-8 developers in previous roles
+- Master's degree in Computer Science from MIT
+
+I'm particularly excited about this opportunity because:
+1. Your focus on AI/ML aligns with my recent projects
+2. The collaborative culture you describe matches my work style
+3. The opportunity to work on large-scale distributed systems
+
+I've attached my resume and portfolio. Some highlights:
+- Built a microservices platform handling 10M+ requests/day
+- Reduced deployment time by 70% through CI/CD improvements
+- Mentored 12 junior developers over the past 2 years
+
+I'm currently employed but available for interviews with 1 week notice. My expected salary range is $140,000-$160,000 based on market research and my experience level.
+
+I'm available for an initial call:
+- Monday-Friday: 6-8 PM EST
+- Weekends: Flexible
+
+Thank you for considering my application. I look forward to discussing how I can contribute to your team.
+
+Best regards,
+Michael Chen
+michael.chen@email.com
++1-555-0167
+LinkedIn: linkedin.com/in/michaelchen
+GitHub: github.com/mchen
+
+Attachments:
+- Resume_MichaelChen.pdf
+- Portfolio_Projects.pdf

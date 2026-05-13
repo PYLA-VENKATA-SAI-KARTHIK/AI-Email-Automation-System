@@ -1,0 +1,57 @@
+# Core Dependencies for AI Email Automation System
+
+# Google Gemini API - Our LLM provider (FREE tier available)
+google-generativeai==0.3.2
+
+# Gmail API - For real-time email fetching
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+google-api-python-client==2.108.0
+
+# Data validation and parsing - Ensures AI outputs are structured correctly
+pydantic==2.5.3
+
+# Environment variable management - Keeps API keys secure
+python-dotenv==1.0.0
+
+# JSON handling (built-in, but listing for clarity)
+# json - Built into Python
+
+# Optional but recommended:
+# Rich console output for better debugging
+rich==13.7.0
+
+# Type hints support
+typing-extensions==4.9.0
+
+# ============================================
+# EXPLANATION FOR EACH LIBRARY:
+# ============================================
+
+# 1. google-generativeai
+#    - Official Google Gemini API client
+#    - Provides access to Gemini Pro (free tier: 60 requests/min)
+#    - Why: Our LLM for classification, summarization, extraction
+#    - Alternative: openai, anthropic, ollama
+
+# 2. pydantic
+#    - Data validation using Python type hints
+#    - Converts AI's JSON strings into Python objects
+#    - Why: Ensures AI outputs match expected schema
+#    - Example: Validates {"category": "support"} has correct fields
+
+# 3. python-dotenv
+#    - Loads environment variables from .env file
+#    - Why: Keeps API keys out of code (security best practice)
+#    - Usage: GEMINI_API_KEY stored in .env, not in code
+
+# 4. rich (optional)
+#    - Beautiful terminal output with colors and formatting
+#    - Why: Makes debugging easier, shows progress clearly
+#    - Not required but highly recommended for learning
+
+# ============================================
+# INSTALLATION:
+# ============================================
+# Run: pip install -r requirements.txt
+# Or individually: pip install google-generativeai pydantic python-dotenv rich

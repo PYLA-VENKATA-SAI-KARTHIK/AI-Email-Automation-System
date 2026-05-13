@@ -1,0 +1,21 @@
+Subject: URGENT: Cannot access my account - Error 403
+
+Hi Support Team,
+
+I've been trying to log into my account for the past 2 hours but keep getting an "Error 403: Forbidden" message. This is extremely urgent as I have a client presentation in 30 minutes and need to access my project files.
+
+I've tried:
+- Clearing my browser cache
+- Using incognito mode
+- Trying different browsers (Chrome, Firefox, Safari)
+- Resetting my password
+
+Nothing works! My account email is john.doe@techcorp.com and my user ID is TC-45892.
+
+This is blocking critical work. Please help ASAP!
+
+Best regards,
+John Doe
+Senior Project Manager
+TechCorp Solutions
+Phone: +1-555-0123
